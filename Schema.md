@@ -22,10 +22,12 @@
 | `id`          | integer     | not null, primary key |
 | `name`        | string      | not null, indexed     |
 | `description` | string      | not null              |
+| `admin_id`    | integer     | not null, indexed     |
 | `created_at`  | datetime    | not null              |
 | `updated_at`  | datetime    | not null              |
 
 * indexed on `name`
+* admin_id references users
 * has_many channels
 
 ## `Channels`
