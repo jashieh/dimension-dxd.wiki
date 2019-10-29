@@ -92,3 +92,11 @@
 
 * user can belong to many servers
 * index on [:server_id, :user_id], unique: true
+
+
+## `Friends Joins Table`
+| `column name` | `data type` | `details`                      |
+|---------------|-------------|--------------------------------|
+| `id`          | integer     | not null, primary key          |
+| `user1_id`    | integer     | not null, indexed, foreign key |
+| `user2_id`    | integer     | not null, indexed, foreign key |
