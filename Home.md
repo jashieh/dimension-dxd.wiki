@@ -3,6 +3,6 @@
 <a href="">Discord Live</a>
 * <a href="">MVP list</a>
 * <a href="https://github.com/jashieh/discord/wiki/Schema">Schema</a>
-* <a href="">Sample State</a>
+* <a href="https://github.com/jashieh/discord/wiki/sample-state">Sample State</a>
 * <a href="">Frontend routes and components</a>
 * <a href="">Backend routes</a>
