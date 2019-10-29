@@ -72,6 +72,7 @@
 | `column name` | `data type` | `details`                      |
 |---------------|-------------|--------------------------------|
 | `id`          | integer     | not null, primary key          |
+| `symbol`      | string      | not null, primary key          |
 | `user_id`     | string      | not null, indexed, foreign key |
 | `message_id`  | string      | not null, indexed, foreign key |
 | `created_at`  | datetime    | not null                       |
