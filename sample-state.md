@@ -36,6 +36,7 @@
   errors: {
     login: ["Incorrect username/password"],
   },
+  activeChannel: { channelId: 1 },
   session: { currentUserId: 25 }
 }
 ```
