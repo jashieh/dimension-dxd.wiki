@@ -4,5 +4,5 @@
 * <a href="">MVP list</a>
 * <a href="https://github.com/jashieh/discord/wiki/Schema">Schema</a>
 * <a href="https://github.com/jashieh/discord/wiki/sample-state">Sample State</a>
-* <a href="">Frontend routes and components</a>
+* <a href="https://github.com/jashieh/discord_clone/wiki/frontend-routes">Frontend routes and components</a>
 * <a href="https://github.com/jashieh/discord_clone/wiki/backend-routes">Backend routes</a>
