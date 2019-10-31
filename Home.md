@@ -5,4 +5,4 @@
 * <a href="https://github.com/jashieh/discord/wiki/Schema">Schema</a>
 * <a href="https://github.com/jashieh/discord/wiki/sample-state">Sample State</a>
 * <a href="">Frontend routes and components</a>
-* <a href="">Backend routes</a>
+* <a href="https://github.com/jashieh/discord_clone/wiki/backend-routes">Backend routes</a>
