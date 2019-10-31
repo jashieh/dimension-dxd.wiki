@@ -4,9 +4,37 @@
     users: {
       1: {
         id: 1,
-        username: "justin"
-        serversOwned: [1,2]
+        username: "justin",
+        servers: [1,2]
       },
+    }, 
+    servers: {
+      1: {
+        id: 1,
+        name: "server1"
+      }
+    },
+    serversUsers: {
+      1: {
+         serverId: 1,
+         userId: 1
+      },
+      2: {
+         serverId: 2,
+         userId: 1
+      }
+    },
+    channels: {
+      1: {
+        id: 1,
+        serverId: 1,
+        name: "channel1"
+      },
+      2: {
+        id: 2,
+        serverId: 1,
+        name: "channel2"
+      }
     },
     messages: {
       1: {
