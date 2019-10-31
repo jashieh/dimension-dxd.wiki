@@ -19,6 +19,10 @@
 * `PATCH /api/servers/:id` - edit a server
 * `DELETE /api/servers/:id` - delete a server
 
+### `servers_users`
+* `POST /api/servers_users` - join a server
+* `DELETE /api/servers_users` - leave a server
+
 ### `Channels`
 * `POST /api/servers/:id/channels` - create a channel within a server
 * `DELETE /api/servers/:id/channels/:id` - delete a channel from a server
