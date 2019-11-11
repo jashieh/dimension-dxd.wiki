@@ -1,7 +1,7 @@
 # Discord Design Documents
 
 <a href="">Discord Live</a>
-* <a href="">MVP list</a>
+* <a href="https://github.com/jashieh/dimension-dxd/wiki/mvp-List">MVP list</a>
 * <a href="https://github.com/jashieh/discord/wiki/Schema">Schema</a>
 * <a href="https://github.com/jashieh/discord/wiki/sample-state">Sample State</a>
 * <a href="https://github.com/jashieh/discord_clone/wiki/frontend-routes">Frontend routes and components</a>
