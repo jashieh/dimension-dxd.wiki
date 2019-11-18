@@ -1,4 +1,4 @@
-# Discord Design Documents
+# Dimension Design Documents
 
 <a href="https://dimension-dxd.herokuapp.com/#/" target="_blank">Dimension Live</a>
 * <a href="https://github.com/jashieh/dimension-dxd/wiki/mvp-List">MVP list</a>
