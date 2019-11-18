@@ -8,6 +8,20 @@
         servers: [1,2]
       },
     }, 
+    friends: {
+      1: {
+        user1_id: 1,
+        user2_id: 2,
+        pending: false
+      },
+    },
+    pending: {
+      1: {
+        user1_id: 1,
+        user2_id: 2,
+        pending: true
+      },
+    }
     servers: {
       1: {
         id: 1,
