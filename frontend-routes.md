@@ -2,7 +2,8 @@
 * Root
   * App
     * Navbar
-    * Main component
+    * Welcome Page
+    * Friends Page
 * /
   * Splash
 * /login
@@ -13,6 +14,7 @@
   * serversIndex
 * /servers/:serverId/
   * channelIndex
+  * OnlineUsers
 * /channel/:channelId
   * messageIndex
   * usersIndex
